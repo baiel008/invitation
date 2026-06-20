@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Жибек ❤️ Love Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="app">
+  <div id="bg"></div>
+  <div id="glow1" class="glow"></div>
+  <div id="glow2" class="glow"></div>
+  <div id="glow3" class="glow"></div>
+  <canvas id="particles-canvas"></canvas>
+  <div id="vignette"></div>
+  <div id="dissolve"></div>
+
+  <div id="scenes">
+
+    <!-- SCENE 1 -->
+    <section class="scene active" data-scene="1">
+      <div class="title-text">Привет, любимая моя девочка Жибек ❤️</div>
+      <div class="sub-text">У меня кое-что для тебя ✨</div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- SCENE 2 -->
+    <section class="scene" data-scene="2">
+      <div class="heart-shine-wrap">
+        <svg class="big-heart-svg" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="40%" stop-color="#ffc0da"/>
+              <stop offset="100%" stop-color="#ff4d94"/>
+            </linearGradient>
+          </defs>
+          <path d="M50 85 C20 60 0 40 0 22 C0 5 14 -2 27 5 C38 11 44 20 50 30 C56 20 62 11 73 5 C86 -2 100 5 100 22 C100 40 80 60 50 85 Z" fill="url(#heartGrad)"/>
+        </svg>
+        <div class="heart-letters" id="heartLetters"></div>
+      </div>
+      <div class="caption">Только для тебя ❤️</div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- SCENE 3 -->
+    <section class="scene" data-scene="3">
+      <div class="glass-card">
+        <div class="typing-text" id="typing3"></div>
+        <div class="mini-hearts-row" id="miniHearts3">
+          <span>💗</span><span>💕</span><span>💖</span><span>💕</span><span>💗</span>
+        </div>
+      </div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- SCENE 4 -->
+    <section class="scene" data-scene="4">
+      <div class="question-text">Ты согласна? ❤️</div>
+      <div class="btn-row" id="btnRow">
+        <button class="btn btn-yes" id="btnYes">ДА</button>
+        <button class="btn btn-no" id="btnNo" style="top:50%; left:65%;">НЕТ</button>
+      </div>
+    </section>
+
+    <!-- SCENE 5 -->
+    <section class="scene" data-scene="5">
+      <div class="yes-burst-text">Дааа, любимая моя ❤️</div>
+      <div class="sub-text" id="yesSub2">Я очень рад, что ты согласилась 😊</div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- SCENE 6 -->
+    <section class="scene" data-scene="6">
+      <div class="glass-card">
+        <div class="typing-text" id="typing6"></div>
+      </div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- SCENE 7 -->
+    <section class="scene" data-scene="7">
+      <div class="glass-card">
+        <div class="typing-text" id="typing7"></div>
+      </div>
+      <div class="hint">Дважды нажми на экран ❤️</div>
+    </section>
+
+    <!-- FINAL SCENE -->
+    <section class="scene" data-scene="8">
+      <div class="final-heart-wrap">
+        <svg class="final-heart-svg" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="finalHeartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="40%" stop-color="#ffc0da"/>
+              <stop offset="100%" stop-color="#ff4d94"/>
+            </linearGradient>
+          </defs>
+          <path d="M50 85 C20 60 0 40 0 22 C0 5 14 -2 27 5 C38 11 44 20 50 30 C56 20 62 11 73 5 C86 -2 100 5 100 22 C100 40 80 60 50 85 Z" fill="url(#finalHeartGrad)"/>
+        </svg>
+        <div class="final-names">Жибек ❤️ Байэл</div>
+      </div>
+      <div class="destiny-text" id="destinyText">Судьба хочет,
+чтобы вы встретились как можно скорее ✨</div>
+      <div class="final-extra" id="finalExtra"></div>
+    </section>
+
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
